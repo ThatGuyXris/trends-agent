@@ -1,30 +1,5 @@
 [
   {
-    "title": "Dive Club's Design Hiring Deep Dive: What the Job Market Actually Looks Like for Designers Right Now",
-    "url": "https://dive-club.beehiiv.com/",
-    "date": "2026-10-06"
-  },
-  {
-    "title": "Lenny's Newsletter: Tech Workers' Identity Is Splitting in Two — And Designers Are the Most Anxious",
-    "url": "https://www.lennysnewsletter.com/p/how-tech-workers-are-feeling-in-2026",
-    "date": "2026-10-12"
-  },
-  {
-    "title": "The Pragmatic Engineer: Building Resilient Distributed Systems With Sam Newman — A Timely Counterweight to Agent-First Architecture",
-    "url": "https://newsletter.pragmaticengineer.com/archive",
-    "date": "2026-10-07"
-  },
-  {
-    "title": "Nearly 200 Technologists Begin Building an Independent Fork of the U.S. Web Design System",
-    "url": "https://en.wikipedia.org/wiki/U.S._Web_Design_System",
-    "date": "2026-10-12"
-  },
-  {
-    "title": "Maggie Appleton on Design Engineering: Building Personal 'Jigs' With AI Agents as the New Prototyping Primitive",
-    "url": "https://newsletter.pragmaticengineer.com/p/design-engineering-with-maggie-appleton",
-    "date": "2026-10-12"
-  },
-  {
     "title": "Smashing Magazine: Accessibility and Agentic AI — Why AI Strategy Must Start With Inclusion",
     "url": "https://www.smashingmagazine.com/",
     "date": "2026-10-14"
@@ -448,5 +423,30 @@
     "title": "The Pragmatic Engineer: Is Amazon's Writing Culture Collapsing Because of AI?",
     "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
     "date": "2026-11-19"
+  },
+  {
+    "title": "Smashing Magazine: User Onboarding Best Practices — Designing Streamlined First-Time Experiences",
+    "url": "https://www.smashingmagazine.com/2026/11/user-onboarding-best-practices/",
+    "date": "2026-11-23"
+  },
+  {
+    "title": "Lenny's Newsletter: What It Takes to Be a Great PM in the AI Era — Sherif Mansour on the Artist PM Advantage",
+    "url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
+    "date": "2026-11-22"
+  },
+  {
+    "title": "Lenny's Newsletter Community Wisdom: Giving Feedback on AI-Generated Designs and Getting AI to Write Less Like AI",
+    "url": "https://lennysnewsletter.com/p/community-wisdom-handling-context",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "The Pragmatic Engineer: When AI Writes Almost All Code — Change Failure Rates Up 30% as Quality Concerns Mount",
+    "url": "https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what",
+    "date": "2026-11-23"
+  },
+  {
+    "title": "The Pragmatic Engineer: Internal 'Vibe-Coding' Platforms — Ramp's Glass and Stripe's Harbor Signal a New Era of Non-Engineer App Building",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-trend-of-building-internal-aeb",
+    "date": "2026-10-15"
   }
 ]
