@@ -1,30 +1,5 @@
 [
   {
-    "title": "Smashing Magazine: Accessibility and Agentic AI — Why AI Strategy Must Start With Inclusion",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-10-14"
-  },
-  {
-    "title": "Smashing Magazine: Psychology Insights Cookbook — Using Scarcity, Social Proof, and Prospect Theory in UX",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-10-13"
-  },
-  {
-    "title": "The Pragmatic Engineer: DHH's Rails World Keynote Declares the End of Hand-Written Code at 37signals",
-    "url": "https://newsletter.pragmaticengineer.com/",
-    "date": "2026-10-01"
-  },
-  {
-    "title": "The Pragmatic Engineer: Tech Companies Move to Open AI Models — Uber, Stripe, and Coinbase Cut AI Bills With Smart Routing",
-    "url": "https://newsletter.pragmaticengineer.com/",
-    "date": "2026-10-08"
-  },
-  {
-    "title": "Lenny's Newsletter: Why Every Company Now Needs to Think and Operate Like a Lab Team — Josh Woodward of Google Labs",
-    "url": "https://www.lennysnewsletter.com/p/why-every-company-now-needs-to-think",
-    "date": "2026-10-11"
-  },
-  {
     "title": "Uber's AI Infrastructure Deep Dive: How a Decade of Developer Tooling Made Agentic AI Possible",
     "url": "https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside",
     "date": "2026-10-14"
@@ -448,5 +423,30 @@
     "title": "The Pragmatic Engineer: Internal 'Vibe-Coding' Platforms — Ramp's Glass and Stripe's Harbor Signal a New Era of Non-Engineer App Building",
     "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-trend-of-building-internal-aeb",
     "date": "2026-10-15"
+  },
+  {
+    "title": "How Anthropic Builds Software in 2026: Claude's API Rewritten in Rust, AI Agents Reshaping Engineering",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+    "date": "2026-11-25"
+  },
+  {
+    "title": "The Pragmatic Engineer Essay Challenge: Real Engineers on What Happens When AI Writes All the Code",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "Brad Frost: Community Is the Antidote to AI Hype — Over 1,000 Practitioners Build a Calmer Space",
+    "url": "https://bradfrost.com/blog/post/navigating-this-moment-together/",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "Brad Frost at Detach! Conference: Putting AI and Design Systems to Work Together in Production",
+    "url": "https://bradfrost.com/blog/post/making-better-products-with-design-systems/",
+    "date": "2026-11-20"
+  },
+  {
+    "title": "Abliterated AI Models: The Railway Hack Reveals a New Class of AI-Assisted Cyber Threat",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
+    "date": "2026-11-19"
   }
 ]
