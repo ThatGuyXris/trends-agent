@@ -1,30 +1,5 @@
 [
   {
-    "title": "Uber's AI Infrastructure Deep Dive: How a Decade of Developer Tooling Made Agentic AI Possible",
-    "url": "https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside",
-    "date": "2026-10-14"
-  },
-  {
-    "title": "The Pulse: OpenAI Engineer Accused of Spying — and AI Fluency Is Now Being Tested Live in Big Tech Interviews",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-openai-software-engineer",
-    "date": "2026-10-16"
-  },
-  {
-    "title": "Alternative to NPS for Dev Tools: Smashing Magazine Surfaces a Practical UX Measurement Shift",
-    "url": "https://www.smashingmagazine.com/2026/10/alternative-to-nps-for-dev-tools/",
-    "date": "2026-10-12"
-  },
-  {
-    "title": "The Death of the Button: Smashing Magazine Declares Intent-Driven AI Experiences Are Redefining the UX Designer's Role",
-    "url": "https://www.smashingmagazine.com/2026/09/death-of-the-button-best-interface-is-no-interface/",
-    "date": "2026-09-09"
-  },
-  {
-    "title": "2026 AI Design Field Report: Most Designers at Large Companies Are Still Handing Off — Not Shipping to Production",
-    "url": "https://www.dive.club/ideas/2026-ai-design-field-report",
-    "date": "2026-10-16"
-  },
-  {
     "title": "Smashing Magazine: Is Your Organisation Messing Up AI Adoption?",
     "url": "https://www.smashingmagazine.com/2026/10/is-your-organization-messing-up-ai-adoption/",
     "date": "2026-10-16"
@@ -448,5 +423,30 @@
     "title": "Abliterated AI Models: The Railway Hack Reveals a New Class of AI-Assisted Cyber Threat",
     "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
     "date": "2026-11-19"
+  },
+  {
+    "title": "Smashing Magazine: Tokens Glossary — A Cross-System Vocabulary for Naming Design Tokens",
+    "url": "https://www.smashingmagazine.com/",
+    "date": "2026-11-25"
+  },
+  {
+    "title": "The Pragmatic Engineer: Software Engineering After Code Becomes Cheap — Satya Nadella on AI's Impact on Engineers",
+    "url": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
+    "date": "2026-11-16"
+  },
+  {
+    "title": "The Pragmatic Engineer Essay Challenge: Category Winners Reveal How AI Is Reshaping Solo Builders and Startups",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "Lenny's Newsletter: PM Openings Up 75% as Design Hiring Hits Record Lows — The Three-Tier Tech Talent Collapse",
+    "url": "https://aiweekly.co/alerts/lennys-newsletter-pm-openings-up-75-as-engineer-hiring-halves",
+    "date": "2026-11-11"
+  },
+  {
+    "title": "The Pragmatic Engineer: incident.io Slashes AI Spend from $4,500 to $1,600 Per Dev Per Month — The Open Model Shift Accelerates",
+    "url": "https://blog.pragmaticengineer.com/",
+    "date": "2026-11-12"
   }
 ]
