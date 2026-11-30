@@ -1,30 +1,5 @@
 [
   {
-    "title": "Smashing Magazine: Is Your Organisation Messing Up AI Adoption?",
-    "url": "https://www.smashingmagazine.com/2026/10/is-your-organization-messing-up-ai-adoption/",
-    "date": "2026-10-16"
-  },
-  {
-    "title": "Smashing Magazine: Design Token Naming Guide — Six Interactive Lessons to Master Naming Conventions",
-    "url": "https://www.smashingmagazine.com/2026/10/design-token-naming-guide/",
-    "date": "2026-10-16"
-  },
-  {
-    "title": "Smashing Magazine: How to Stop the Stakeholder Swirl — Making Design Reviews Productive",
-    "url": "https://www.smashingmagazine.com/2026/10/how-to-stop-the-stakeholder-swirl/",
-    "date": "2026-10-15"
-  },
-  {
-    "title": "The Pragmatic Engineer: The Pragmatic Engineer AMA — How Gergely Orosz Built a Media Company Inside a Newsletter",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-ama",
-    "date": "2026-10-19"
-  },
-  {
-    "title": "Dive Club: How Patrick Morgan Built a Custom Prototyping Environment for Sublime Security — and Accidentally Invented a New AI Design Tool",
-    "url": "https://www.dive.club/",
-    "date": "2026-10-19"
-  },
-  {
     "title": "Smashing Magazine: Embracing Playful Imperfection With the CSS random() Function",
     "url": "https://www.smashingmagazine.com/2026/10/embracing-playful-imperfection-css-random-function/",
     "date": "2026-10-20"
@@ -448,5 +423,30 @@
     "title": "The Pragmatic Engineer: incident.io Slashes AI Spend from $4,500 to $1,600 Per Dev Per Month — The Open Model Shift Accelerates",
     "url": "https://blog.pragmaticengineer.com/",
     "date": "2026-11-12"
+  },
+  {
+    "title": "Lenny's Podcast: 'Coding Is Solved — Now What Do We Do?' with Simon Willison",
+    "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Lenny's Newsletter: Late-2026 AI Model Benchmark — Gemini 4 Neon Beats GPT-6.2 and Claude Across 25 Real-World Tasks",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Lenny's Newsletter Community Wisdom: Getting Hired at a Lower Level, Building Product Sense as an Engineer, and Learning from Agent Traces",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+    "date": "2026-11-28"
+  },
+  {
+    "title": "Smashing Magazine: A New Community for In-House UX Practitioners Launches with Weekly Calls and a Shared Resource Library",
+    "url": "https://www.smashingmagazine.com/articles/",
+    "date": "2026-11-06"
+  },
+  {
+    "title": "The Pragmatic Engineer: Inference Engineering Deep-Dive — When to Leave Frontier Lab APIs and How to Choose Models, Providers, and GPU Strategy",
+    "url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+    "date": "2026-11-17"
   }
 ]
