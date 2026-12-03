@@ -1,30 +1,5 @@
 [
   {
-    "title": "Smashing Magazine: Embracing Playful Imperfection With the CSS random() Function",
-    "url": "https://www.smashingmagazine.com/2026/10/embracing-playful-imperfection-css-random-function/",
-    "date": "2026-10-20"
-  },
-  {
-    "title": "Smashing Magazine: Improving Design Critiques — Best Practices for More Effective Feedback Culture",
-    "url": "https://www.smashingmagazine.com/2026/10/improving-design-critiques/",
-    "date": "2026-10-20"
-  },
-  {
-    "title": "The Pragmatic Engineer: What's the ROI of Software Engineers' AI Spending? Data From 27 Companies",
-    "url": "https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers",
-    "date": "2026-10-20"
-  },
-  {
-    "title": "Lenny's Newsletter: Inside the Black Box of AI — How Models Actually Think, With Emmanuel Ameisen of Anthropic",
-    "url": "https://www.lennysnewsletter.com/p/a-mind-expanding-conversation-on",
-    "date": "2026-10-18"
-  },
-  {
-    "title": "Dive Club: How Google Designs for AI at Scale — Rhiannon Bell, VP of UX for Google Search",
-    "url": "https://www.dive.club/episodes",
-    "date": "2026-10-06"
-  },
-  {
     "title": "Accessibility and the Changing Internet: Cassidy Williams on Why Inclusion Is Finally Getting Attention",
     "url": "https://www.smashingmagazine.com/2026/10/accessibility-and-the-internet/",
     "date": "2026-10-22"
@@ -448,5 +423,30 @@
     "title": "The Pragmatic Engineer: Inference Engineering Deep-Dive — When to Leave Frontier Lab APIs and How to Choose Models, Providers, and GPU Strategy",
     "url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
     "date": "2026-11-17"
+  },
+  {
+    "title": "Ramp's Seven-Decision Playbook for Going AI-Native in a Regulated Industry",
+    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Smashing Magazine: Building a Personal Cross-Browser Testing Checklist from Hard-Won Mistakes",
+    "url": "https://www.smashingmagazine.com/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Brad Frost Launches Public AI Design Systems Resource Hub with Jev and Claude Concierge",
+    "url": "https://github.com/Brad-Frost-Web/ai-design-systems-resources",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Lenny's Newsletter: Communicating to Executives in the AI Era Requires a Radical Brevity Upgrade",
+    "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Smashing Magazine: Making Immersive LLM Chat Experiences More Accessible",
+    "url": "https://www.smashingmagazine.com/",
+    "date": "2026-12-01"
   }
 ]
