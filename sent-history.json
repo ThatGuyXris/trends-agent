@@ -1,30 +1,5 @@
 [
   {
-    "title": "Accessibility and the Changing Internet: Cassidy Williams on Why Inclusion Is Finally Getting Attention",
-    "url": "https://www.smashingmagazine.com/2026/10/accessibility-and-the-internet/",
-    "date": "2026-10-22"
-  },
-  {
-    "title": "Redesigning Complex Navigation: How Intercom Rebuilt Its Information Architecture Around Clarity",
-    "url": "https://www.smashingmagazine.com/2026/10/redesigning-complex-navigation/",
-    "date": "2026-10-21"
-  },
-  {
-    "title": "Anthropic Builds Its Own Version Control System — and Gets Accused of Ripping Off an Open-Source Project",
-    "url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-builds-its-own-source-control-system/",
-    "date": "2026-10-22"
-  },
-  {
-    "title": "The Rise of Internal Vibe-Coding Platforms: Ramp and Stripe Let Non-Engineers Build Their Own Tools",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-internal-vibe-coding-apps",
-    "date": "2026-10-15"
-  },
-  {
-    "title": "Dive Club's 'Marble Toss': A Fresh Drop on the Future of Design Practice",
-    "url": "https://dive-club.beehiiv.com/",
-    "date": "2026-10-23"
-  },
-  {
     "title": "Smashing Magazine: Accordion Icons — Which Work Best?",
     "url": "https://www.smashingmagazine.com/",
     "date": "2026-10-23"
@@ -447,6 +422,31 @@
   {
     "title": "Smashing Magazine: Making Immersive LLM Chat Experiences More Accessible",
     "url": "https://www.smashingmagazine.com/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Smashing Magazine: AI and Accessibility — Can You Trust AI-Written Accessible Code?",
+    "url": "https://www.smashingmagazine.com/",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "The Pragmatic Engineer: New Gig Economy Pays Devs $150–$250/hr to Train AI Models",
+    "url": "https://newsletter.pragmaticengineer.com/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "The Pragmatic Engineer: How Ramp Builds with AI — Custom Coding Agents, Automated Code Review, and Internal Tools Turned Products",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Smashing Magazine: AI-Powered Prototyping with shadcn/ui, Design Tokens, and Vercel's v0",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-586/",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "Smashing Magazine: Site Seeing — Ahmad Shadeed's Tool Visualises Responsive Layouts Beyond Viewport Size",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-587/",
     "date": "2026-12-01"
   }
 ]
