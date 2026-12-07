@@ -1,30 +1,5 @@
 [
   {
-    "title": "Smashing Magazine: Accordion Icons — Which Work Best?",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-10-23"
-  },
-  {
-    "title": "The Pragmatic Engineer: Engineering Management Is Being Rewritten — Will Larson on AI, Career Ladders, and the Shifting Role of the EM",
-    "url": "https://newsletter.pragmaticengineer.com/archive",
-    "date": "2026-10-21"
-  },
-  {
-    "title": "Lenny's Newsletter: An 86-Minute Guide to Finding Product-Market Fit — Rob Snyder's PULL Framework",
-    "url": "https://www.lennysnewsletter.com/p/an-86-minute-guide-to-finding-pmf",
-    "date": "2026-10-25"
-  },
-  {
-    "title": "Brad Frost's AI & Design Systems Course Completes — A Signal That DS+AI Is Now a Teachable Discipline",
-    "url": "https://bradfrost.com/blog/",
-    "date": "2026-10-06"
-  },
-  {
-    "title": "The Pragmatic Engineer: Agent-Authored PRs Now Outnumber Human-Authored PRs on GitHub",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-state-of-the-tech-industry-in",
-    "date": "2026-10-06"
-  },
-  {
     "title": "AI SRE Is Becoming a Real Engineering Role — Not Just a Vendor Buzzword",
     "url": "https://newsletter.pragmaticengineer.com/p/ai-sre",
     "date": "2026-10-27"
@@ -448,5 +423,30 @@
     "title": "Smashing Magazine: Site Seeing — Ahmad Shadeed's Tool Visualises Responsive Layouts Beyond Viewport Size",
     "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-587/",
     "date": "2026-12-01"
+  },
+  {
+    "title": "Anthropic Rewrites Its Entire Messages API from Python to Rust in Five Months Using Claude Agents — Engineers Never Read 80% of the Code",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Amazon's Six-Pager Writing Culture Is Collapsing as Documents Become AI-Generated and AI-Read",
+    "url": "https://blog.pragmaticengineer.com/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Smashing Magazine's Evals Lab Reframes AI Quality Testing as a Core Design and Engineering Discipline",
+    "url": "https://www.smashingmagazine.com/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Modern CSS Features Risk Trading JavaScript Complexity for Harder-to-Reason CSS — Smashing Magazine Sounds the Alarm",
+    "url": "https://www.smashingmagazine.com/",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "AI Agents Are Increasing Output but Degrading Code Quality — Engineering Leaders Report a 30% Rise in Change Failure Rates",
+    "url": "https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what",
+    "date": "2026-12-07"
   }
 ]
