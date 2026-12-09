@@ -1,30 +1,5 @@
 [
   {
-    "title": "AI SRE Is Becoming a Real Engineering Role — Not Just a Vendor Buzzword",
-    "url": "https://newsletter.pragmaticengineer.com/p/ai-sre",
-    "date": "2026-10-27"
-  },
-  {
-    "title": "Reddit Built Its Own AI Prototyping Tool — and It's Changing How Designers Work With Real Data",
-    "url": "https://www.lennysnewsletter.com/p/why-reddit-built-its-own-ai-prototyping",
-    "date": "2026-10-26"
-  },
-  {
-    "title": "Smashing Magazine's TARS Framework Gives Product Teams a Single UX Metric for Feature Impact",
-    "url": "https://www.smashingmagazine.com/2026/10/measuring-impact-product-features-tars/",
-    "date": "2026-10-26"
-  },
-  {
-    "title": "AI Personal Agents Go Head-to-Head: Claude Duet, Grok, Dot, and Muse Ranked Across Real Tasks",
-    "url": "https://www.lennysnewsletter.com/p/grok-vs-dot-vs-muse-vs-claude-duet",
-    "date": "2026-10-28"
-  },
-  {
-    "title": "AI Is Forcing a Complete Rethink of Software Security — A Month of Breaches in a Single Day",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-do-we-need-to-rethink-software",
-    "date": "2026-10-22"
-  },
-  {
     "title": "Smashing Magazine: 'Shaping Designers and Design Teams' — Jason Mesut's Self-Reflection Framework Goes Mainstream",
     "url": "https://www.smashingmagazine.com/",
     "date": "2026-10-28"
@@ -447,6 +422,31 @@
   {
     "title": "AI Agents Are Increasing Output but Degrading Code Quality — Engineering Leaders Report a 30% Rise in Change Failure Rates",
     "url": "https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Smashing Magazine: How To Make Your Design System Documentation AI-Ready",
+    "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Lenny's Newsletter: The Management Prism — A Nine-Sentence Framework for Assessing Manager Effectiveness",
+    "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "The Pragmatic Engineer: Building a Bare-Metal Cloud with 48 People — Railway's Security Lessons and AI-Powered Self-Hacking",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Lenny's Podcast: Forward Deployed Engineering Is Tech's Fastest-Growing Role — Job Postings Up 400% in One Year",
+    "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Smashing Magazine: How To Become a Senior Designer — The Mindset Shifts That Actually Matter",
+    "url": "https://www.smashingmagazine.com/2026/12/how-to-become-a-senior-designer/",
     "date": "2026-12-07"
   }
 ]
