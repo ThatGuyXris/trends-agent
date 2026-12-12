@@ -1,30 +1,5 @@
 [
   {
-    "title": "Smashing Magazine: 'Shaping Designers and Design Teams' — Jason Mesut's Self-Reflection Framework Goes Mainstream",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-10-28"
-  },
-  {
-    "title": "The Pragmatic Engineer: AI SRE Goes Under the Microscope — Has Any AI Actually Held the Pager Overnight?",
-    "url": "https://newsletter.pragmaticengineer.com/p/ai-sre",
-    "date": "2026-10-27"
-  },
-  {
-    "title": "The Pragmatic Engineer: AI Is Making Long-Avoided Code Migrations Finally Happen — Asana Did It in Two Weeks",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-we-need-to-talk-about-migrations",
-    "date": "2026-10-22"
-  },
-  {
-    "title": "Lenny's Newsletter: How I AI — Building an iPhone App With Zero Technical Skills",
-    "url": "https://www.lennysnewsletter.com/",
-    "date": "2026-10-29"
-  },
-  {
-    "title": "Smashing Magazine Announces AI 2027 Conference — AI-Ready Design Systems and AI + Figma Take Centre Stage",
-    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-582/",
-    "date": "2026-10-23"
-  },
-  {
     "title": "The Death of the Button: Smashing Magazine on Intent-Driven UI Beyond Clicks and Menus",
     "url": "https://www.smashingmagazine.com/",
     "date": "2026-11-02"
@@ -448,5 +423,30 @@
     "title": "Smashing Magazine: How To Become a Senior Designer — The Mindset Shifts That Actually Matter",
     "url": "https://www.smashingmagazine.com/2026/12/how-to-become-a-senior-designer/",
     "date": "2026-12-07"
+  },
+  {
+    "title": "Smashing Magazine: AI Designs Better from Synthesized User Data Than Raw Research Findings",
+    "url": "https://www.smashingmagazine.com/",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Smashing Magazine Launches 'Maturing Design Systems' — Ben Callahan's New Framework for Design System Growth",
+    "url": "https://www.smashingmagazine.com/2026/12/meet-maturing-design-systems/",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Brad Frost Champions Ben Callahan's 'Design Systems Maturity' Book on Launch Day",
+    "url": "https://bradfrost.com/links/post/ben-callahan/",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "The Pragmatic Engineer: Anthropic and Microsoft Reportedly Lobbying to Restrict Capable Open AI Models",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "The Pragmatic Engineer Deep-Dives the 'Software Factory' — Buzzword or the Next Phase of Engineering?",
+    "url": "https://newsletter.pragmaticengineer.com/p/software-factory",
+    "date": "2026-12-08"
   }
 ]
