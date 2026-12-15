@@ -1,30 +1,5 @@
 [
   {
-    "title": "The Death of the Button: Smashing Magazine on Intent-Driven UI Beyond Clicks and Menus",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "Smashing Magazine: Rethinking Data Visualisation — A UX Approach to Dashboards That Actually Drive Decisions",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "The Pragmatic Engineer: The State of the Tech Industry in 2026 — Engineering Specialisations Are Disappearing as Teams Shrink",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-state-of-the-tech-industry-in",
-    "date": "2026-11-02"
-  },
-  {
-    "title": "The Pragmatic Engineer: DHH Declares the End of Coding by Hand at 37signals — Sparking Industry-Wide Debate",
-    "url": "https://blog.pragmaticengineer.com/the-pulse-ror-creator-sparks-new-death-of-coding-by-hand-debate/",
-    "date": "2026-11-01"
-  },
-  {
-    "title": "Lenny's Newsletter: How a 19-Year-Old Intern Built the Growth Engine Behind a $2B AI Company",
-    "url": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
-    "date": "2026-11-01"
-  },
-  {
     "title": "How Software Engineering Is Changing: A Tale of Two Eras — The Pragmatic Engineer's Reader Essay Challenge Winner Reveals a Profession Split in Two",
     "url": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
     "date": "2026-11-03"
@@ -448,5 +423,30 @@
     "title": "The Pragmatic Engineer Deep-Dives the 'Software Factory' — Buzzword or the Next Phase of Engineering?",
     "url": "https://newsletter.pragmaticengineer.com/p/software-factory",
     "date": "2026-12-08"
+  },
+  {
+    "title": "Maggie Appleton Argues Every Designer Now Needs a Speculative Design Practice as AI Outpaces Design Cycles",
+    "url": "https://maggieappleton.com/unreasonable-times",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Smashing Magazine: The Future of Web Performance — 11 Open Questions Shaping the Next Era",
+    "url": "https://www.smashingmagazine.com/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Lenny's Newsletter: Jeff Patton Makes the Case That AI Is Just Letting Teams Do Dumb Things Faster",
+    "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Lenny's Newsletter Community Wisdom: Navigating the Director Promotion Trap and the Overwhelm Nobody Warns You About",
+    "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Smashing Magazine: Moving Beyond Flat Design — From Skeuomorphism to Apple's Liquid Glass and What Comes Next",
+    "url": "https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-to-interactive-experiences/",
+    "date": "2026-12-11"
   }
 ]
