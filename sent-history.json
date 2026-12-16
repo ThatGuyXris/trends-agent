@@ -1,30 +1,5 @@
 [
   {
-    "title": "How Software Engineering Is Changing: A Tale of Two Eras — The Pragmatic Engineer's Reader Essay Challenge Winner Reveals a Profession Split in Two",
-    "url": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
-    "date": "2026-11-03"
-  },
-  {
-    "title": "Maggie Appleton's New Talk: 'Fortune Telling and Speculative Design' at Granola Design Engineering Night",
-    "url": "https://maggieappleton.com/garden",
-    "date": "2026-11-04"
-  },
-  {
-    "title": "Smashing Magazine: Modern CSS Might Actually Make Your Front-End More Complex — Not Less",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-03"
-  },
-  {
-    "title": "CSS random() Function Brings Designed Imperfection to the Web — No JavaScript Required",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-03"
-  },
-  {
-    "title": "Brad Frost's 'Laser Storm' Post Signals a New Personal Creative Season After AI & Design Systems Course Completion",
-    "url": "https://bradfrost.com/blog/",
-    "date": "2026-10-06"
-  },
-  {
     "title": "Smashing Magazine Launches Dedicated Community for In-House UX Practitioners",
     "url": "https://www.smashingmagazine.com/2026/11/a-new-community-for-in-house-ux-people/",
     "date": "2026-11-06"
@@ -448,5 +423,30 @@
     "title": "Smashing Magazine: Moving Beyond Flat Design — From Skeuomorphism to Apple's Liquid Glass and What Comes Next",
     "url": "https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-to-interactive-experiences/",
     "date": "2026-12-11"
+  },
+  {
+    "title": "The Pragmatic Engineer: One Developer, a New Programming Language, and Three Months — The Story of Exact",
+    "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Smashing Magazine: Debugging Mobile Applications on Real Devices — Best Practices for Android and iOS",
+    "url": "https://www.smashingmagazine.com/2026/12/debugging-mobile-applications-on-real-devices/",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "The Pragmatic Engineer: Post-Quantum Cryptography Urgency Spikes After Reports AI Could Break P-256 Elliptic Curve",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "The Pragmatic Engineer: 'Frictionless' — Nicole Forsgren and Abi Noda Argue Great Developer Experience Is How Teams Win in the AI Age",
+    "url": "https://newsletter.pragmaticengineer.com/p/frictionless",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Smashing Magazine: Designing a Multi-Brand Design System — How Wise Built One System Across Multiple Brands",
+    "url": "https://www.smashingmagazine.com/2026/12/designing-a-multi-brand-design-system/",
+    "date": "2026-12-15"
   }
 ]
