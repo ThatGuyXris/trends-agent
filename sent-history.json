@@ -1,30 +1,5 @@
 [
   {
-    "title": "The Pragmatic Engineer: Scaling Slack and GitHub — Maude Lemaire on Infrastructure Lessons and Keeping Engineering Judgment Human",
-    "url": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "The Pragmatic Summit 2027 Announced — Gergely Orosz Brings Engineering's Defining Conversations Back to San Francisco",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
-    "date": "2026-11-06"
-  },
-  {
-    "title": "Lenny's Newsletter Publishes 2026 Holiday Gift Guide — A Curated Window Into the Product Community's Aesthetic and Values",
-    "url": "https://www.lennysnewsletter.com/p/lennys-newsletter-holiday-gift-guide-057",
-    "date": "2026-11-09"
-  },
-  {
-    "title": "Smashing Magazine's Front-End Boilerplates Round-Up Goes Live — A Signal That Starter Kits Are Back in Fashion",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-03"
-  },
-  {
-    "title": "Maggie Appleton's 'Gas Town' Essay on Agent Orchestration Patterns Gains Fresh Attention — Reframing Where Human Oversight Belongs",
-    "url": "https://maggieappleton.com/gastown",
-    "date": "2026-11-09"
-  },
-  {
     "title": "Lenny's Newsletter: State of the Tech Job Market Late 2026 — PMs Are Winning, Designers Are Hurting",
     "url": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late",
     "date": "2026-11-10"
@@ -448,5 +423,30 @@
     "title": "The Pragmatic Engineer: New Gig Economy Pays Developers $150–$250/Hour to Train AI Models",
     "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
     "date": "2026-12-03"
+  },
+  {
+    "title": "Smashing Magazine: A Beginner's Guide to Good Agentic Etiquette",
+    "url": "https://www.smashingmagazine.com/2026/12/beginners-guide-agentic-etiquette/",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Smashing Magazine: How to Make Your Design System Documentation AI-Ready",
+    "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "The Pragmatic Engineer: Building AI Agents with Angie Jones",
+    "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-angie-jones",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "The Pragmatic Engineer: Building a Bare-Metal Cloud Provider with 48 People — Railway",
+    "url": "https://newsletter.pragmaticengineer.com/p/railway",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "The Pragmatic Engineer: Is Amazon's Six-Pager Writing Culture Collapsing Because of AI?",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-collapsing",
+    "date": "2026-12-10"
   }
 ]
