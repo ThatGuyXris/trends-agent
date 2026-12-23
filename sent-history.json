@@ -1,30 +1,5 @@
 [
   {
-    "title": "Lenny's Newsletter: State of the Tech Job Market Late 2026 — PMs Are Winning, Designers Are Hurting",
-    "url": "https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late",
-    "date": "2026-11-10"
-  },
-  {
-    "title": "The Pragmatic Engineer: Software Correctness & Supply Chain Security With Sean Allen — Recentring Fundamentals in the Age of AI-Generated Code",
-    "url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
-    "date": "2026-11-10"
-  },
-  {
-    "title": "Lenny's Newsletter: How a Founder Built a Better Duolingo With Codex — Real-Time Voice AI Is Now a Viable Product Primitive",
-    "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-this-founder-built-a",
-    "date": "2026-11-09"
-  },
-  {
-    "title": "Smashing Magazine: Icons in Web UIs — Lea Verou on Using CSS to Insert and Control Icons Without Touching HTML",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-10"
-  },
-  {
-    "title": "Lenny's Newsletter: Claude Fable 5.2 Reviewed — Anthropic's New Frontier Model Turns Tweets Into Animated Videos and Blurry Photos Into Assembly Guides",
-    "url": "https://www.lennysnewsletter.com/p/claude-fable-52-review-fast-creative",
-    "date": "2026-11-09"
-  },
-  {
     "title": "Smashing Magazine: Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
     "url": "https://www.smashingmagazine.com/",
     "date": "2026-11-12"
@@ -448,5 +423,30 @@
     "title": "The Pragmatic Engineer: Is Amazon's Six-Pager Writing Culture Collapsing Because of AI?",
     "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-collapsing",
     "date": "2026-12-10"
+  },
+  {
+    "title": "Smashing Magazine: Designing AI Recommendations Users Can Own — A Five-Question Diagnostic for UX Practitioners",
+    "url": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "The Pragmatic Engineer: Year in Review — How 2026 Became the Year of the Software Factory",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "The Pragmatic Engineer Essay Challenge (Part 2): Building Software Factories, Organisational Change from Within, and Veteran Engineer Reflections",
+    "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "The Pragmatic Engineer: Anthropic & Microsoft Seek to Limit Open Models — The TRACE Bill Explained",
+    "url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Smashing Magazine Launches 'Maturing Design Systems' — A New Book by Ben Callahan Formalising Design System Growth",
+    "url": "https://www.smashingmagazine.com/2026/12/maturing-design-systems/",
+    "date": "2026-12-09"
   }
 ]
