@@ -1,30 +1,5 @@
 [
   {
-    "title": "Smashing Magazine: Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-12"
-  },
-  {
-    "title": "Smashing Magazine: How To AI UXR — Building AI-Augmented User Research Operations",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-12"
-  },
-  {
-    "title": "The Pragmatic Engineer: The Pulse — What Can We Learn From the Railway Hack? Abliterated AI Models Enter the Threat Landscape",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
-    "date": "2026-11-12"
-  },
-  {
-    "title": "GitHub Next Launches Central Agentic Ops (CAO) Research Prototype — Governing Multi-Agent Workflows Across Repositories",
-    "url": "https://githubnext.com/",
-    "date": "2026-11-13"
-  },
-  {
-    "title": "The Pragmatic Engineer: incident.io Cuts AI Spend From $4,500 to $1,600 Per Dev Per Month — A Turning Point in AI ROI Discipline",
-    "url": "https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend/",
-    "date": "2026-11-12"
-  },
-  {
     "title": "The Pragmatic Engineer: Satya Nadella on Software Engineering After Code Becomes Cheap",
     "url": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
     "date": "2026-11-16"
@@ -448,5 +423,30 @@
     "title": "Smashing Magazine Launches 'Maturing Design Systems' — A New Book by Ben Callahan Formalising Design System Growth",
     "url": "https://www.smashingmagazine.com/2026/12/maturing-design-systems/",
     "date": "2026-12-09"
+  },
+  {
+    "title": "The Pragmatic Engineer's Year in Review: How 2026 Became the Year Everything Changed in Software Engineering",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Smashing Magazine Newsletter #590: System Diagramming Tools for Designers and the Enterprise UX Deep-Dive",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-590/",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Smashing Magazine: Moving Beyond Flat Design — Apple's Liquid Glass and the Return of Interactive, Tactile UIs",
+    "url": "https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "The Pragmatic Engineer: The Rise of Internal Vibe-Coding Platforms — How Ramp's 'Glass' and Stripe's 'Harbor' Are Redefining Who Builds Software",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-trend-of-building-internal",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Brad Frost on 'Getting AI to Use Your Ingredients': How Design Systems Must Evolve for the Agentic Era",
+    "url": "https://bradfrost.com/links/post/building-design-systems-for-an-agentic-future-honest-design-talks/",
+    "date": "2026-12-15"
   }
 ]
