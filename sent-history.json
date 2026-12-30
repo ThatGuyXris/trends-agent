@@ -1,30 +1,5 @@
 [
   {
-    "title": "Brad Frost Launches bradfrost/skills — AI Agent Skills for Design System Inspection and Repair",
-    "url": "https://bradfrost.com/blog/post/skills-to-pay-the-bills/",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "Brad Frost: 'Foundations Matter More Than Ever' — A Case for Craft in the AI Age",
-    "url": "https://bradfrost.com/blog/post/foundations-matter-more-than-ever/",
-    "date": "2026-11-16"
-  },
-  {
-    "title": "The Pragmatic Engineer: Inference Engineering for Software Engineers — A New Discipline Emerges",
-    "url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "Smashing Magazine Announces AI 2027 Conference — A Dedicated Online Event for AI-Ready Design Systems",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "Smashing Magazine: A New Community for In-House UX People — Filling the Gap Between Solo Practitioners and Agencies",
-    "url": "https://www.smashingmagazine.com/articles/",
-    "date": "2026-11-06"
-  },
-  {
     "title": "The Pragmatic Engineer: Software Factories and Human Code Review Is Dead — CodeRabbit CEO on 5,000 PRs a Month",
     "url": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
     "date": "2026-11-18"
@@ -448,5 +423,30 @@
     "title": "Brad Frost on Community as the Underrated Foundation of Design Systems",
     "url": "https://bradfrost.com/blog/post/community-matters-more-than-ever/",
     "date": "2026-12-04"
+  },
+  {
+    "title": "Smashing Magazine: Manual vs. Automated Accessibility Testing — Where Each One Failed Me",
+    "url": "https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "The Pragmatic Engineer: Why Did Outlook Email Go Down for 24 Hours?",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go-down",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "The Pragmatic Engineer: Tech Companies Move to Open AI Models — AT&T Cuts AI Bill by 56%",
+    "url": "https://blog.pragmaticengineer.com/the-pulse-tech-companies-move-to-open-ai-models/",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "The Pragmatic Engineer: Google's Antigravity 2.0 Drops 'IDE' — and Developers Are Not Happy",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-antigravity-20-takes-ide",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Smashing Magazine: The Accessibility Debt of Vibe Coding",
+    "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+    "date": "2026-12-17"
   }
 ]
