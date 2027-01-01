@@ -1,30 +1,5 @@
 [
   {
-    "title": "The Pragmatic Engineer: Software Factories and Human Code Review Is Dead — CodeRabbit CEO on 5,000 PRs a Month",
-    "url": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
-    "date": "2026-11-18"
-  },
-  {
-    "title": "Smashing Magazine: AI Sped Up the Build — How Can Accessibility Testing Keep Up?",
-    "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "Smashing Magazine: Open Visualization Academy Launches — Alberto Cairo's Free Platform for Information Design and Data Literacy",
-    "url": "https://www.smashingmagazine.com/",
-    "date": "2026-11-19"
-  },
-  {
-    "title": "Smashing Magazine: Declarative Dragging — A New Approach to Simplifying Drag-and-Drop Interactions on the Web",
-    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-585/",
-    "date": "2026-11-17"
-  },
-  {
-    "title": "The Pragmatic Engineer: Is Amazon's Writing Culture Collapsing Because of AI?",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
-    "date": "2026-11-19"
-  },
-  {
     "title": "Smashing Magazine: User Onboarding Best Practices — Designing Streamlined First-Time Experiences",
     "url": "https://www.smashingmagazine.com/2026/11/user-onboarding-best-practices/",
     "date": "2026-11-23"
@@ -448,5 +423,30 @@
     "title": "Smashing Magazine: The Accessibility Debt of Vibe Coding",
     "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
     "date": "2026-12-17"
+  },
+  {
+    "title": "GitHub Alternatives for the AI Era — The Pragmatic Engineer's New Deep-Dive on Agentic Reliability",
+    "url": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Brad Frost's 'Vibe-Killer' and AI-on-Rails Tooling: Keeping AI Inside Your Design System",
+    "url": "https://bradfrost.com/blog/post/making-better-products-with-design-systems/",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Token Spend Breaks Engineering Budgets — A New FinOps Crisis Across the Industry",
+    "url": "https://blog.pragmaticengineer.com/the-pulse-token-spend-breaks-budgets-what-next/",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Smashing Magazine's New CSS Features for 2027: Linked Parameters, Compression Dictionaries, and the Great CSS Expansion",
+    "url": "https://shop.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-580/",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Declarative Dragging: A New Paradigm for Smooth Drag-and-Drop Without Imperative Code",
+    "url": "https://www.smashingmagazine.com/the-smashing-newsletter/smashing-newsletter-issue-585/",
+    "date": "2027-01-01"
   }
 ]
